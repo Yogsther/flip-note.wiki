@@ -8,6 +8,7 @@ All you need to join is a username and a password. No email is required. [Click 
 
 ### Learn more!
 Checkout the WIKI for more information and help about using the website and it's tools.
+Take a look at [Get started!](https://github.com/Yogsther/flip-note/wiki/Get-started!) first.
 
 ### Apply for STAFF
 
